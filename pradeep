@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pradeep Kumar - Digital Marketing Freelancer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: #003366;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin: 5px 0;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #003366;
+      margin-bottom: 10px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin-bottom: 10px;
+      padding-left: 15px;
+      position: relative;
+    }
+    ul li::before {
+      content: "•";
+      color: #003366;
+      position: absolute;
+      left: 0;
+    }
+    footer {
+      background: #f4f4f4;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    a {
+      color: #003366;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .cta {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .cta a {
+      display: inline-block;
+      background: #003366;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+    .cta a:hover {
+      background: #0055aa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pradeep Kumar</h1>
+    <p>Digital Marketing Freelancer</p>
+    <p>📧 <a href="mailto:pradeep.digitalmarketing2025@gmail.com" style="color:#fff;">pradeep.digitalmarketing2025@gmail.com</a></p>
+    <p>🌐 <a href="https://www.linkedin.com/in/pradeep-koshta-651137b0/" target="_blank" style="color:#fff;">LinkedIn Profile</a></p>
+  </header>
+
+  <section>
+    <h2>👋 Introduction</h2>
+    <p>I am a Digital Marketer with 8+ years of experience helping businesses establish a strong online presence and generate measurable results. I specialize in creating tailored digital strategies that increase traffic, improve visibility, and drive sales.</p>
+  </section>
+
+  <section>
+    <h2>🔹 Services I Offer</h2>
+    <ul>
+      <li>SEO (Search Engine Optimization): On-page, off-page, and technical SEO to rank websites higher on Google.</li>
+      <li>Google Ads: Campaign setup, optimization, and management to maximize ROI.</li>
+      <li>Social Media Marketing: Strategy, content planning, and paid campaigns on Facebook, Instagram, LinkedIn, and more.</li>
+      <li>Email Marketing: Automated campaigns, newsletters, and funnel optimization.</li>
+      <li>Analytics & Conversion Optimization: Tracking, reporting, and improving performance with data-driven insights.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>🛠 Tools I Use</h2>
+    <p>Google Ads | Meta Ads Manager | Ahrefs | SEMrush | HubSpot | Mailchimp | Google Analytics | Data Studio</p>
+  </section>
+
+  <section class="cta">
+    <h2>📩 Let’s Work Together</h2>
+    <p>If you’re looking for a result-driven digital marketing partner to grow your business, let’s connect!</p>
+    <a href="mailto:pradeep.digitalmarketing2025@gmail.com">Hire Me</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Pradeep Kumar | Digital Marketing Freelancer</p>
+  </footer>
+</body>
+</html>
